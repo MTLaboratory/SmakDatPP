@@ -1,7 +1,6 @@
 # Privacy Policy
 
 **App:** SmakDat
-**Effective Date:** 2026-02-23
 **Last Updated:** 2026-02-23
 
 ---
